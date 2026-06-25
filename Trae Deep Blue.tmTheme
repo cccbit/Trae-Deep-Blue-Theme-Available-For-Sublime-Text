@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>Trae Deep Blue</string>
+	<key>settings</key>
+	<array>
+		<dict>
+			<key>settings</key>
+			<dict>
+				<key>background</key>
+				<string>#171B26</string>
+				<key>foreground</key>
+				<string>#DADDE5</string>
+				<key>caret</key>
+				<string>#DADDE5</string>
+				<key>lineHighlight</key>
+				<string>#282B3A</string>
+				<key>selection</key>
+				<string>#343B4D</string>
+				<key>invisibles</key>
+				<string>#AABCF23D</string>
+				<key>gutter</key>
+				<string>#171B26</string>
+				<key>gutterForeground</key>
+				<string>#9599A6</string>
+			</dict>
+		</dict>
+
+		<!-- 注释 -->
+		<dict>
+			<key>name</key>
+			<string>Comments</string>
+			<key>scope</key>
+			<string>comment, punctuation.definition.comment</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#737780</string>
+			</dict>
+		</dict>
+
+		<!-- 变量 -->
+		<dict>
+			<key>name</key>
+			<string>Variables</string>
+			<key>scope</key>
+			<string>variable, string constant.other.placeholder</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#DED47E</string>
+			</dict>
+		</dict>
+
+		<!-- 关键字 -->
+		<dict>
+			<key>name</key>
+			<string>Keywords</string>
+			<key>scope</key>
+			<string>keyword, storage.type, storage.modifier</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#B38CFF</string>
+			</dict>
+		</dict>
+
+		<!-- 函数 -->
+		<dict>
+			<key>name</key>
+			<string>Functions</string>
+			<key>scope</key>
+			<string>entity.name.function, meta.function-call, support.function</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#F29D79</string>
+			</dict>
+		</dict>
+
+		<!-- 类与类型 -->
+		<dict>
+			<key>name</key>
+			<string>Classes</string>
+			<key>scope</key>
+			<string>entity.name.type, entity.name.class, entity.name.namespace</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#F0D8FF</string>
+			</dict>
+		</dict>
+
+		<!-- 字符串 -->
+		<dict>
+			<key>name</key>
+			<string>Strings</string>
+			<key>scope</key>
+			<string>string, string.quoted.double, string.quoted.single</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#82D99F</string>
+			</dict>
+		</dict>
+
+		<!-- 数字布尔 -->
+		<dict>
+			<key>name</key>
+			<string>Numbers</string>
+			<key>scope</key>
+			<string>constant.numeric, constant.language.boolean</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#F48CCA</string>
+			</dict>
+		</dict>
+
+		<!-- 常量、运算符 -->
+		<dict>
+			<key>name</key>
+			<string>Constants & Operators</string>
+			<key>scope</key>
+			<string>constant.language, support.constant, constant.character, punctuation, keyword.control</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#80BBFF</string>
+			</dict>
+		</dict>
+
+		<!-- HTML标签 -->
+		<dict>
+			<key>name</key>
+			<string>HTML Tags</string>
+			<key>scope</key>
+			<string>entity.name.tag, punctuation.definition.tag</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#F2858C</string>
+			</dict>
+		</dict>
+
+		<!-- HTML属性 -->
+		<dict>
+			<key>name</key>
+			<string>HTML Attributes</string>
+			<key>scope</key>
+			<string>entity.other.attribute-name</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#DED47E</string>
+			</dict>
+		</dict>
+
+		<!-- 错误无效代码 -->
+		<dict>
+			<key>name</key>
+			<string>Invalid</string>
+			<key>scope</key>
+			<string>invalid, invalid.illegal</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#F2858C</string>
+			</dict>
+		</dict>
+	</array>
+	<key>uuid</key>
+	<string>3487e986-7737-4292-b187-traedeepblue001</string>
+</dict>
+</plist>
