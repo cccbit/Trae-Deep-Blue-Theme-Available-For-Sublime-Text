@@ -5,9 +5,7 @@
 2. 菜单：Preferences > Browse Packages
 3. 进入 User 文件夹
 4. 把 Trae Deep Blue.tmTheme 粘贴到此目录
-6. 重启 Sublime
-7. 打开：Preferences > Color Scheme > User > Trae Deep Blue
-8. 打开 Preferences > Settings，粘贴下面 UI 配色（可选，软件界面颜色方案）
+5. 打开 Preferences > Settings，粘贴下面 UI 配色
 ```javascript  
    {
     "theme": "Dark.sublime-theme",
@@ -25,3 +23,5 @@
     "tab_inactive_fg": "#9599A6"
 }
 ```
+6. 重启 Sublime
+7. 打开：Preferences > Color Scheme > User > Trae Deep Blue
